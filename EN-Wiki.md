@@ -1,7 +1,7 @@
-# [RU Wiki](#features)
+# [RU Wiki](https://github.com/LencoDigitexer/trydex/wiki/RU-Wiki)
 ***
 
-## EN Wiki
+# EN Wiki
 + [Features](#features)
 + [How to host TrydeX](#how-to-host-trydex)
 + [How to host TrydeX with Docker](#how-to-host-trydex-with-docker)
