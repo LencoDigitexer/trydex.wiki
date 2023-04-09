@@ -41,7 +41,7 @@ git clone https://github.com/lencodigitexer/trydex.git
 
 Rename the config and opensearch file
 ```
-cd librex
+cd trydex
 mv config.php.example config.php
 mv opensearch.xml.example opensearch.xml
 ```
@@ -58,7 +58,7 @@ server {
 
         server_name your.domain;
 
-        root /var/www/html/librex;
+        root /var/www/html/trydex;
         index index.php;
 
         location ~ \.php$ {
@@ -139,13 +139,3 @@ Example result for general search:
 ...
 ]
 ```
-
-
-# RU Wiki
-+ [Особенности](https://github.com/LencoDigitexer/trydex/wiki/features)
-+ [Хостинг TrydeX](https://github.com/LencoDigitexer/trydex/wiki/How-to-host-LibreX)
-+ [Хостинг TrydeX используя Docker](https://github.com/LencoDigitexer/trydex/wiki/How-to-host-LibreX-with-Docker)
-
-+ [Как добавить свой экземпляр в список](https://github.com/LencoDigitexer/trydex/wiki/How-to-add-your-instance-to-the-list)
-+ [TrydeX API](https://github.com/LencoDigitexer/trydex/wiki/LibreX-API)
-+ [Донат](https://github.com/LencoDigitexer/trydex/wiki/Donate)
